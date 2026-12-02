@@ -47,10 +47,10 @@
     <text x="700" y="787" fill="#5A5D66" font-size="19">No page limit</text>
   </g>
 
-  <text x="88" y="870" fill="#5A5D66" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="2">SUBMISSION DEADLINE · ALL TRACKS</text>
-  <text x="88" y="930" fill="#16181D" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">November 22, 2026</text>
-  <line x1="88" y1="918" x2="518" y2="918" stroke="#16181D" stroke-width="3"/>
-  <text x="540" y="930" fill="#16181D" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">November 25, 2026</text>
+  <text x="88" y="870" fill="#5A5D66" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5">RESEARCH · PROPOSALS &amp; PERSPECTIVES</text>
+  <text x="88" y="930" fill="#16181D" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">November 25, 2026</text>
+  <text x="540" y="870" fill="#3346D3" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="1.5">FAST REVIEW · EXTENDED</text>
+  <text x="540" y="930" fill="#3346D3" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700">December 9, 2026</text>
   <text x="88" y="968" fill="#5A5D66" font-family="Arial, Helvetica, sans-serif" font-size="21">11:59 PM Anywhere on Earth (AoE)</text>
 
   <g filter="url(#soft-shadow)">
