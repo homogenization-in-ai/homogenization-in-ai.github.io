@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title description">
   <title id="title">Homogenization in AI — HPAI@AAAI2027</title>
-  <desc id="description">Flyer for the Homogenization in AI bridge program at AAAI 2027 in Montreal, February 16–17, 2027. Includes venue, submission tracks, deadlines, and a QR code linking to the event website.</desc>
+  <desc id="description">Flyer for the Homogenization in AI bridge program at AAAI 2027 in Montreal, February 17, 2027. Includes venue, submission tracks, deadlines, and a QR code linking to the event website.</desc>
   <defs>
     <clipPath id="city-crop">
       <path d="M1090 0H1920V1080H1435Z"/>
@@ -26,8 +26,7 @@
     <circle cx="14" cy="14" r="13" fill="#3346D3"/>
     <path d="M14 7v14M7 14h14" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
     <text x="43" y="13" fill="#5A5D66" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="2">WHEN</text>
-    <text x="43" y="51" fill="#16181D" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700">February 16–17, 2027</text>
-    <text x="43" y="80" fill="#5A5D66" font-family="Arial, Helvetica, sans-serif" font-size="21">Exact date TBD</text>
+    <text x="43" y="51" fill="#16181D" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700">February 17, 2027</text>
   </g>
   <g transform="translate(535 550)">
     <path d="M15 1C6 1 0 8 0 16c0 12 15 29 15 29s15-17 15-29C30 8 24 1 15 1Zm0 21a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z" fill="#E0772B"/>
